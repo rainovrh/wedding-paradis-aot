@@ -21,7 +21,7 @@ export const weddingConfig: WeddingConfig = {
       parentsLine: "Putra dari Tuan Grisha Yeager & Ny. Carla Yeager",
       socialHandle: "@eren.yeager.paradis",
       socialUrl: "https://instagram.com/eren.yeager.paradis",
-      portraitSrc: "/images/couple/eren-portrait..webp",
+      portraitSrc: "/images/couple/eren-portrait.webp",
       portraitAlt: "Potret editorial Eren Yeager dalam setelan formal obsidian",
       quote:
         "Kebebasan sejati bukan lagi soal melintasi tembok, melainkan pulang ke tempat namamu selalu menungguku.",
@@ -34,7 +34,7 @@ export const weddingConfig: WeddingConfig = {
       parentsLine: "Putri dari Keluarga Ackerman & Keturunan Azumabito",
       socialHandle: "@mikasa.ackerman.paradis",
       socialUrl: "https://instagram.com/mikasa.ackerman.paradis",
-      portraitSrc: "/images/couple/mikasa-portrait..webp",
+      portraitSrc: "/images/couple/mikasa-portrait.webp",
       portraitAlt: "Potret editorial Mikasa Ackerman dengan gaun gading dan aksen syal crimson",
       quote:
         "Sejak syal merah itu terikat di musim dingin tahun 845, seluruh langkahku selalu mengarah pada satu rumah.",
