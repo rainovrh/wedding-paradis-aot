@@ -47,7 +47,8 @@ body {
   font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
 }
 
-body[data-scroll-locked="true"] {
+body[data-scroll-locked="true"],
+body[data-lightbox-open="true"] {
   overflow: hidden;
   touch-action: none;
   overscroll-behavior: none;

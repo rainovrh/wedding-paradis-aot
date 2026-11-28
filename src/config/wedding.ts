@@ -210,7 +210,7 @@ export const weddingConfig: WeddingConfig = {
       aspectRatio: "3/4",
       width: 900,
       height: 1200,
-      gridSpan: "md:col-span-1 md:row-span-2",
+      gridSpan: "col-span-1",
     },
     {
       id: "gal-02",
@@ -218,10 +218,10 @@ export const weddingConfig: WeddingConfig = {
       alt: "Detail hangat momen syal merah di antara Eren dan Mikasa",
       caption: "Potret #02 — Sehelai syal crimson yang tak pernah lekang oleh waktu.",
       loreDate: "Tembok Rose · Tahun 850",
-      aspectRatio: "4/3",
-      width: 1200,
+      aspectRatio: "16/9",
+      width: 1600,
       height: 900,
-      gridSpan: "md:col-span-2",
+      gridSpan: "col-span-2",
     },
     {
       id: "gal-03",
@@ -232,7 +232,7 @@ export const weddingConfig: WeddingConfig = {
       aspectRatio: "3/4",
       width: 900,
       height: 1200,
-      gridSpan: "md:col-span-1",
+      gridSpan: "col-span-1",
     },
     {
       id: "gal-04",
@@ -243,7 +243,7 @@ export const weddingConfig: WeddingConfig = {
       aspectRatio: "16/9",
       width: 1600,
       height: 900,
-      gridSpan: "md:col-span-2",
+      gridSpan: "col-span-2",
     },
     {
       id: "gal-05",
@@ -254,7 +254,7 @@ export const weddingConfig: WeddingConfig = {
       aspectRatio: "3/4",
       width: 900,
       height: 1200,
-      gridSpan: "md:col-span-1 md:row-span-2",
+      gridSpan: "col-span-1",
     },
     {
       id: "gal-06",
@@ -262,10 +262,10 @@ export const weddingConfig: WeddingConfig = {
       alt: "Cahaya pagi lembut menyinari momen santai di kabin pegunungan",
       caption: "Potret #06 — Pagi yang damai tanpa gema sirene atau perang.",
       loreDate: "Kabin Pegunungan · Tahun 857",
-      aspectRatio: "4/3",
-      width: 1200,
+      aspectRatio: "16/9",
+      width: 1600,
       height: 900,
-      gridSpan: "md:col-span-1",
+      gridSpan: "col-span-2",
     },
     {
       id: "gal-07",
@@ -276,7 +276,7 @@ export const weddingConfig: WeddingConfig = {
       aspectRatio: "3/4",
       width: 900,
       height: 1200,
-      gridSpan: "md:col-span-1",
+      gridSpan: "col-span-1",
     },
     {
       id: "gal-08",
@@ -284,10 +284,10 @@ export const weddingConfig: WeddingConfig = {
       alt: "Momen perayaan hangat bersama rekan terpercaya di ruang jamuan",
       caption: "Potret #08 — Bersulang untuk hari esok yang penuh kedamaian.",
       loreDate: "Rose Banquet · Tahun 857",
-      aspectRatio: "4/3",
-      width: 1200,
+      aspectRatio: "16/9",
+      width: 1600,
       height: 900,
-      gridSpan: "md:col-span-2",
+      gridSpan: "col-span-2",
     },
   ],
   preweddingVideo: {
@@ -320,7 +320,7 @@ export const weddingConfig: WeddingConfig = {
     qris: {
       merchantName: "EREN & MIKASA — PARADIS WEDDING",
       nmid: "ID102026000104857",
-      imageSrc: "/images/gift/qris-paradis.png",
+      imageSrc: "/gift/qris-paradis.png",
     },
     physicalAddress: {
       recipient: "Eren Yeager & Mikasa Ackerman",
