@@ -35,14 +35,14 @@ export function CoverOverlay() {
   };
 
   return (
-    <AnimatePresence onExitComplete={handleExitComplete}>
+    <AnimatePresence initial={false} onExitComplete={handleExitComplete}>
       {!isInvitationOpened && (
         <m.section
           key="wedding-cover-overlay"
           role="dialog"
           aria-modal="true"
           aria-labelledby="cover-couple-heading"
-          initial={{ opacity: 1, clipPath: "inset(0% 0% 0% 0%)" }}
+          initial={false}
           exit={
             prefersReducedMotion
               ? { opacity: 0, transition: { duration: 0.15 } }
@@ -61,6 +61,7 @@ export function CoverOverlay() {
               alt="Latar sampul pernikahan Eren Yeager dan Mikasa Ackerman"
               fill
               priority
+              quality={70}
               sizes="100vw"
               onError={() => setHeroError(true)}
               className="object-cover object-center opacity-50"
