@@ -34,6 +34,15 @@ export function sanitizeGuestName(
 }
 
 /**
+ * Sanitizes user-submitted text (guest names, RSVP notes, guestbook wishes)
+ * before persistence by stripping `<script>`/`<style>` blocks, HTML tags,
+ * angle brackets, and non-printable control characters.
+ */
+export function sanitizePlainText(input: string, maxLength = 500): string {
+  return stripHtmlAndControlChars(input, maxLength);
+}
+
+/**
  * Strips script/style blocks, HTML tags, angle brackets, and non-printable
  * control characters while normalizing whitespace for plain-text rendering.
  */

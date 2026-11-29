@@ -15,6 +15,8 @@ import { GallerySection } from "@/components/sections/GallerySection";
 import { LightboxModal } from "@/components/sections/LightboxModal";
 import { LiveStreamSection } from "@/components/sections/LiveStreamSection";
 import { LoveStoryTimeline } from "@/components/sections/LoveStoryTimeline";
+import { RsvpSection } from "@/components/sections/RsvpSection";
+import { WishesSection } from "@/components/sections/WishesSection";
 import { WingsCrest } from "@/components/svg/WingsCrest";
 import { ToastProvider } from "@/components/ui/Toast";
 import { weddingConfig } from "@/config/wedding";
@@ -26,7 +28,8 @@ interface WeddingPageShellProps {
 
 /**
  * Orchestrates global Guest, Audio, Lightbox, and Toast contexts along with
- * the interactive wedding modules implemented through Sprint 4 (M01–M07, M10, M11).
+ * all 11 interactive wedding modules (M01–M11) following Section 5.4 of
+ * ARCHITECTURE.md.
  */
 export function WeddingPageShell({
   sanitizedGuestName,
@@ -63,6 +66,8 @@ export function WeddingPageShell({
                 simulatedPhase={simulatedPhase}
                 onSimulatedPhaseChange={setSimulatedPhase}
               />
+              <RsvpSection />
+              <WishesSection />
               <DigitalGiftSection />
 
               <footer className="border-t border-border-dark bg-obsidian px-4 py-12 text-center text-on-dark">
