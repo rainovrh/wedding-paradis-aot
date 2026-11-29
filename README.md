@@ -86,8 +86,11 @@ npm run build
 
 ## Link Demo untuk Recruiter Testing
 
-Setelah server berjalan (`http://localhost:3000` atau URL produksi Vercel):
-- **Personalisasi Tamu Standar:** `/?to=Hiring+Manager`
-- **Personalisasi Tamu Lore:** `/?to=Levi+Ackerman`
-- **Uji Sanitasi XSS Query:** `/?to=%3Cscript%3Ealert(1)%3C%2Fscript%3E` (otomatis fallback ke `"Tamu Undangan Terhormat"`)
-- **Uji Fallback Tanpa Query:** `/`
+Live Deployment: [https://wedding-paradis-aot.vercel.app/](https://wedding-paradis-aot.vercel.app/)
+
+Gunakan tautan produksi resmi berikut (atau ganti host dengan `http://localhost:3000` saat pengujian lokal):
+
+- **Personalisasi Tamu Standar:** [https://wedding-paradis-aot.vercel.app/?to=Hiring+Manager](https://wedding-paradis-aot.vercel.app/?to=Hiring+Manager)
+- **Personalisasi Tamu Lore:** [https://wedding-paradis-aot.vercel.app/?to=Levi+Ackerman](https://wedding-paradis-aot.vercel.app/?to=Levi+Ackerman)
+- **Uji Sanitasi XSS Query:** [https://wedding-paradis-aot.vercel.app/?to=%3Cscript%3Ealert(1)%3C%2Fscript%3E](https://wedding-paradis-aot.vercel.app/?to=%3Cscript%3Ealert(1)%3C%2Fscript%3E) (otomatis fallback ke `"Tamu Undangan Terhormat"`)
+- **Uji Fallback Tanpa Query:** [https://wedding-paradis-aot.vercel.app/](https://wedding-paradis-aot.vercel.app/)

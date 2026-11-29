@@ -32,45 +32,35 @@ function CeremonyCard({ session, prefersReducedMotion }: CeremonyCardProps) {
         </h3>
 
         <dl className="mt-6 space-y-3.5 border-t border-border-dark pt-5 text-sm">
-          <div className="flex items-start gap-3">
-            <Calendar
-              className="mt-0.5 h-4 w-4 shrink-0 text-brass"
-              strokeWidth={1.6}
-              aria-hidden="true"
-            />
-            <div>
-              <dt className="sr-only">Tanggal Acara</dt>
-              <dd className="font-medium text-on-dark">{session.dateLabel}</dd>
-            </div>
+          <div className="grid grid-cols-[1rem_1fr] items-start gap-x-3">
+            <dt className="pt-0.5 text-brass">
+              <Calendar className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
+              <span className="sr-only">Tanggal Acara</span>
+            </dt>
+            <dd className="font-medium text-on-dark">{session.dateLabel}</dd>
           </div>
 
-          <div className="flex items-start gap-3">
-            <Clock
-              className="mt-0.5 h-4 w-4 shrink-0 text-brass"
-              strokeWidth={1.6}
-              aria-hidden="true"
-            />
-            <div>
-              <dt className="sr-only">Waktu Pelaksanaan</dt>
-              <dd className="font-mono text-sm tabular-nums text-brass">
-                {session.timeLabel}
-              </dd>
-            </div>
+          <div className="grid grid-cols-[1rem_1fr] items-start gap-x-3">
+            <dt className="pt-0.5 text-brass">
+              <Clock className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
+              <span className="sr-only">Waktu Pelaksanaan</span>
+            </dt>
+            <dd className="font-mono text-sm tabular-nums text-brass">
+              {session.timeLabel}
+            </dd>
           </div>
 
-          <div className="flex items-start gap-3">
-            <MapPin
-              className="mt-0.5 h-4 w-4 shrink-0 text-brass"
-              strokeWidth={1.6}
-              aria-hidden="true"
-            />
-            <div className="space-y-0.5">
-              <dt className="sr-only">Lokasi</dt>
-              <dd className="font-medium text-on-dark">{session.venueName}</dd>
-              <dd className="text-xs leading-relaxed text-on-dark/75">
-                {session.venueAddress}
-              </dd>
-            </div>
+          <div className="grid grid-cols-[1rem_1fr] items-start gap-x-3 gap-y-0.5">
+            <dt className="row-span-2 pt-0.5 text-brass">
+              <MapPin className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
+              <span className="sr-only">Lokasi</span>
+            </dt>
+            <dd className="col-start-2 font-medium text-on-dark">
+              {session.venueName}
+            </dd>
+            <dd className="col-start-2 text-xs leading-relaxed text-on-dark/75">
+              {session.venueAddress}
+            </dd>
           </div>
         </dl>
       </div>

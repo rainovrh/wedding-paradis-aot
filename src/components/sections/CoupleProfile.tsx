@@ -41,6 +41,8 @@ function CoupleMemberCard({
             src={member.portraitSrc}
             alt={member.portraitAlt}
             fill
+            loading="eager"
+            fetchPriority="high"
             sizes="(max-width: 768px) 92vw, 440px"
             onError={() => setImageError(true)}
             className="object-cover object-top"
